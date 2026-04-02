@@ -1,0 +1,21 @@
+{
+    "comidas": [
+        {
+            "nome": "Strogonoff de frango",
+            "ingredientes": "Frango, creme de leite, ketchup, mostarda, milho e cogumelo",
+            "preco": 24.99
+        },
+        {
+            "nome": "Macarrão com queijo",
+            "ingredientes": "Macarrão, molho de tomate e queijo",
+            "preco": 14.99
+        }
+    ],
+    "bebidas":[
+        {
+            "nome": "Coca-cola",
+            "ingredientes": "Coca-cola, gelo e limão",
+            "preco": 11.99
+        }
+    ]
+}
