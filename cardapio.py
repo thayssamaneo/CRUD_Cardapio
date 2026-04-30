@@ -134,3 +134,5 @@ def main():
             break
         else:
             print("Escolha uma opção válida")
+
+main()
